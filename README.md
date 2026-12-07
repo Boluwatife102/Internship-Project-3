@@ -191,13 +191,15 @@ These insights can support businesses in developing targeted marketing campaigns
 The project folder contains:
 
 - `Customer_Segmentaion.py` – Main Python analysis script.
-- `marketing_campaign.csv` – Original dataset.
 - `customer_segmentation_results.csv` – Cleaned dataset with cluster assignments.
 - `customer_cluster_profiles.csv` – Average customer characteristics by cluster.
 - `customer_cluster_summary.csv` – Average spending and purchases by cluster.
 - `pca_customer_distribution.png` – PCA visualisation.
 - `elbow_method.png` – Elbow Method chart.
-- `customer_segmentation_clusters.png` – Final cluster visualisation.
+- `customer_segmentation_clusters.png` – Final customer cluster visualisation.
+- `.gitignore` – Excludes the original dataset from GitHub.
+
+**Note:** The original `marketing_campaign.csv` dataset is excluded from this repository..
 
 ---
 
